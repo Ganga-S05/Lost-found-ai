@@ -14,3 +14,19 @@ this makes the accuracy rate better
 
 * “Pure semantic similarity can decrease with longer descriptions due to contextual noise.
 To handle this, we extract key entities like brand, model, color, and case details and combine keyword matching with semantic similarity for stable accuracy.”
+
+
+## Proposed Solution
+We use AI-based similarity matching combined with user verification.
+
+1. Extract features using:
+   - Computer Vision (for images)
+   - NLP (for text descriptions)
+
+2. Calculate similarity using cosine similarity
+
+3. Improve accuracy using:
+   - Keyword matching (brand, color, model)
+   - Follow-up verification questions
+
+4. Final confirmation is done by the user
